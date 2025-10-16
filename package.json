@@ -1,0 +1,19 @@
+{
+  "name": "personal-budget",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Personal Budget Project from Codecademy Backend Engineer Path",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Hallan Anastácio",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
